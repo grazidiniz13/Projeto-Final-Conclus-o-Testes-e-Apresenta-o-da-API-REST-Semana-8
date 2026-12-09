@@ -71,11 +71,3 @@ A documentação de testes e as capturas de tela ficam organizadas em `docs/`:
 Durante o desenvolvimento, os testes e o deploy desta API, consolidei na prática como funciona a segurança de aplicações REST modernas usando autenticação baseada em tokens JWT e autorização por perfis (RBAC). Separar a verificação de identidade (quem é o usuário, via token válido) da verificação de permissão (o que esse usuário pode fazer, conforme seu perfil) torna as regras de acesso mais claras e seguras, além de exigir cuidado com o armazenamento seguro de senhas com Bcrypt e com o gerenciamento de variáveis de ambiente como `JWT_SECRET`.
 
 A documentação interativa com Swagger e os testes cobrindo tanto respostas de sucesso (`200`, `201`) quanto falhas esperadas (`400`, `401`, `403`, `404`) facilitaram a validação das rotas e a reprodução dos cenários de avaliação. Por fim, o deploy no Render reforçou a importância de alinhar o `package.json` (`"type": "module"` e script `"start"`), os comandos de build/start, as variáveis de ambiente e o comportamento de instâncias gratuitas em produção.
-
-## Enviar para o GitHub
-
-```powershell
-git add README.md docs/
-git commit -m "docs: atualiza README com URL de producao, Swagger e reflexao"
-git push origin main
-```
