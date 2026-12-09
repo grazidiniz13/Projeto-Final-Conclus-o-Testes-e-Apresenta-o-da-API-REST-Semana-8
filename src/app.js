@@ -1,0 +1,12 @@
+import express from "express";
+import swaggerUi from "swagger-ui-express";
+import { swaggerSpec } from "./docs/swagger.js";
+import authRoutes from "./routes/authRoutes.js";
+import usuarioRoutes from "./routes/usuarioRoutes.js";
+const app = express();
+app.use(express.json());
+app.get("/", (req, res) => { res.status(200).json({ status: "ok", message: "API de Autenticacao JWT e RBAC em execucao" }); });
+app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
+app.use(authRoutes);
+app.use(usuarioRoutes);
+export default app;
