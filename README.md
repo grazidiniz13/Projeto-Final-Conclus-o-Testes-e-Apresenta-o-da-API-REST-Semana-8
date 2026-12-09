@@ -1,4 +1,3 @@
-[readme.md](https://github.com/user-attachments/files/36076135/readme.md)
 # API REST com Autenticação JWT e Controle de Acesso (RBAC)
 
 API desenvolvida em **Node.js (ES Modules)** e **Express** com hash de senhas via **Bcrypt**, autenticação via **JWT (JSON Web Token)**, controle de acesso baseado em perfis (**RBAC**) e documentação interativa com **Swagger**.
