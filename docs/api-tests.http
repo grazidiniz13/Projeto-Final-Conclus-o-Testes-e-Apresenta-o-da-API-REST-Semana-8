@@ -1,0 +1,9 @@
+@baseUrl = http://localhost:3000
+### Cadastro (201)
+POST {{baseUrl}}/register
+Content-Type: application/json
+{ "nome": "Ana Silva", "email": "ana@teste.com", "senha": "123", "perfil": "admin" }
+### Login (200)
+POST {{baseUrl}}/login
+Content-Type: application/json
+{ "email": "ana@teste.com", "senha": "123" }
