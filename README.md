@@ -6,6 +6,7 @@ API desenvolvida em **Node.js (ES Modules)** e **Express** com hash de senhas vi
 
 * **URL da API em produção:** `https://projeto-final-conclus-o-testes-e.onrender.com`
 * **Documentação Swagger UI:** `https://projeto-final-conclus-o-testes-e.onrender.com/api-docs`
+* ![Demonstração da API](docs/evidencias/demonstracao.gif)
 
 > **Nota sobre instância gratuita:** No plano gratuito do Render, a primeira requisição após um período de inatividade pode demorar cerca de 50 segundos ou mais para responder.
 
