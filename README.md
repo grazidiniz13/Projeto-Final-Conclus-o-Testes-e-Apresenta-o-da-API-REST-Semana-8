@@ -4,7 +4,7 @@ API desenvolvida em **Node.js (ES Modules)** e **Express** com hash de senhas vi
 
 ## Deploy e Documentação Online
 
-* ![Demonstração da API](docs/evidencias/demonstracao.gif)
+![Demonstração da API](docs/evidencias/demonstracao.gif)
 * **URL da API em produção:** `https://projeto-final-conclus-o-testes-e.onrender.com`
 * **Documentação Swagger UI:** `https://projeto-final-conclus-o-testes-e.onrender.com/api-docs`
 
