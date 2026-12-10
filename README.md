@@ -2,7 +2,7 @@
 
 API desenvolvida em **Node.js (ES Modules)** e **Express** com hash de senhas via **Bcrypt**, autenticação via **JWT (JSON Web Token)**, controle de acesso baseado em perfis (**RBAC**) e documentação interativa com **Swagger**.
 
-## Deploy e Documentação Online![Demonstração da API](docs/evidencias/demonstracao.gif)
+## Deploy e Documentação Online![Demonstração da API](docs/evidencias/demonstracao.gif.gif)
 * **URL da API em produção:** `https://projeto-final-conclus-o-testes-e.onrender.com`
 * **Documentação Swagger UI:** `https://projeto-final-conclus-o-testes-e.onrender.com/api-docs`
 
